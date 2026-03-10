@@ -32,7 +32,7 @@ jobs:
 
     - name: Build Docker Image
       run: |
-        docker build -t $ACR_LOGIN_SERVER/$IMAGE_NAME:${{ github.sha }} ./docker
+        docker build -t $ACR_LOGIN_SERVER/$IMAGE_NAME:${{ github.sha }} -f docker/Dockerfile .
 
     - name: Push Image to ACR
       run: |
